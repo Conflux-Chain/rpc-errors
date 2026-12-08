@@ -16,11 +16,23 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@changesets/cli": "^2.27.12",
+    "@changesets/cli": "^2.31.1",
     "@types/node": "^22.10.2",
-    "@xcfx/node": "^0.4.0",
-    "cive": "^0.8.1",
+    "@xcfx/node": "^0.8.0",
+    "cive": "^0.8.5",
     "typescript": "~5.6.2",
-    "vitest": "^3.0.5"
+    "vitest": "^4.1.12"
+  },
+  "pnpm": {
+    "overrides": {
+      "@xcfx/node>cive": "^0.8.5",
+      "tinypool@<2.1.2": "^2.1.2",
+      "@docusaurus/bundler>copy-webpack-plugin": "^14.0.0",
+      "@docusaurus/bundler>css-minimizer-webpack-plugin": "^8.0.0",
+      "@docusaurus/core>webpack-dev-server": "^6.2.1"
+    }
+  },
+  "engines": {
+    "node": ">=22.15.0"
   }
 }
